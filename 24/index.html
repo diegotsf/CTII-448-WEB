@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeira Aula de JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f9;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #mensagem {
+            font-size: 20px;
+            margin-top: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Introdução ao JavaScript</h1>
+    <p>Clique no botão abaixo para ver a linguagem em ação!</p>
+
+    <!-- Botão que disparará a ação -->
+    <button id="meuBotao">Clique Aqui</button>
+
+    <!-- Elemento que terá o texto alterado pelo JavaScript -->
+    <p id="mensagem">Aguardando ação...</p>
+
+    <!-- Código JavaScript -->
+    <script>
+        // 1. Documentação: Seleção de elementos do HTML pelo ID
+        const botao = document.getElementById('meuBotao');
+        const mensagem = document.getElementById('mensagem');
+
+        // 2. Documentação: Adição de um escutador de eventos (Event Listener)
+        // Quando o botão for clicado, a função será executada.
+        botao.addEventListener('click', function() {
+            // Altera o texto do elemento HTML
+            mensagem.textContent = 'Olá, Mundo! O JavaScript alterou esta mensagem com sucesso.';
+            
+            // Exibe uma mensagem no Console do Desenvolvedor (F12)
+            console.log('O botão foi clicado e o código JS foi executado!');
+        });
+    </script>
+</body>
+</html>
